@@ -1,0 +1,6 @@
+2026/04/27-14:54:42.507 e60 Reusing MANIFEST D:\WACAT_Scrapp\wa_session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/04/27-14:54:42.520 e60 Recovering log #3
+2026/04/27-14:54:42.525 e60 Reusing old log D:\WACAT_Scrapp\wa_session\Default\Local Storage\leveldb/000003.log 
+2026/04/27-14:57:44.273 5ad0 Level-0 table #5: started
+2026/04/27-14:57:44.282 5ad0 Level-0 table #5: 20957 bytes OK
+2026/04/27-14:57:44.287 5ad0 Delete type=0 #3
