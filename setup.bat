@@ -16,7 +16,7 @@ echo.
 echo [3/3] Done!
 echo.
 echo ============================================
-echo   Setup selesai. Jalankan "run.bat" untuk
+echo   Setup selesai. Running klik "run.bat" atau CLI ./run.bat untuk
 echo   memulai scraping.
 echo ============================================
 pause
